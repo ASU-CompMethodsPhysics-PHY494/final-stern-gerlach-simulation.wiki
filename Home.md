@@ -3,4 +3,4 @@
 
 4/8/2016: 
 So I will push a chapter in a book that we will source in our report. It goes over the mathematics of using a gaussian wave packet in the Stern-Gerlach experiment. What is confusing to me is how to implement the quantum definition of what is actually occurring. What seems to be happening is that the wave packet goes in, and splits into two wave packets (one spin up and one spin down). We don't know which is the real one until we actually take a measurement. I think we may be able to get around this by using a random number generator for each wave packet. If even it can be spin up or spin down? In classical physics, the spin is predetermined, but we know that this is not true. It is both 'spin up' and 'spin down' in the form of a superposition and by taking a measurement we force it to pick one. Any ideas of how we can implement this? 
-
+-Andrew Durkiewicz
