@@ -12,6 +12,7 @@ Quantum Hamiltonian:
 Time dependent Schrodinger Eqn:
 
 ![](http://mathurl.com/jmcz2kw.png)
+
 inserting into the time dependent Schrodinger equation:
 
 ![](http://mathurl.com/j8e5o2l.png)
