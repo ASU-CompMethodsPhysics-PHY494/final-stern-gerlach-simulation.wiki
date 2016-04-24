@@ -23,3 +23,5 @@ but note that:
 so by multiplying hbar on both sides we end up with this:
 
 ![](http://mathurl.com/zkebu5r.png)
+
+from this we can solve for the time dependent Schrodinger equation. What is confusing is that we don't really understand how to solve for the initial momentum. Also we don't understand just how to do this. Leapfrog or Matrix method? 
