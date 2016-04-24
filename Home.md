@@ -31,3 +31,9 @@ The hamiltonian matrix is defined for the regions:
 from which the corresponding energy eigenstates are as follows:
 
 ![](http://mathurl.com/zdbl83j.png)
+
+which, gives us the state:
+
+![](http://mathurl.com/z68djk9.png)
+
+this represents the gaussian wave packet in the magnetic field during times t = 0 to t= T if we want to know how the wave packet is prior to that, we just plug in t = 0 as the wave packet is a free particle before it enters the magnetic field. Same thing for as it leaves. We can simply plug in T to understand its state after the wave packet leaves the magnetic field (and for all time after that).
