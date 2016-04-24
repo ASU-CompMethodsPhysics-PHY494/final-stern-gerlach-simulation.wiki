@@ -30,4 +30,4 @@ The hamiltonian matrix is defined for the regions:
 
 from which the corresponding energy eigenstates are as follows:
 
-![](http://mathurl.com/jszoc4k.png)
+![](http://mathurl.com/zdbl83j.png)
