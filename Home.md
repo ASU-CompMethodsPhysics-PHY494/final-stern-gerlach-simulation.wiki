@@ -17,4 +17,9 @@ inserting into the time dependent Schrodinger equation:
 
 ![](http://mathurl.com/j8e5o2l.png)
 
-but note that: ![](http://mathurl.com/hl6dewm.png)
+but note that: 
+![](http://mathurl.com/hl6dewm.png)
+
+so by multiplying hbar on both sides we end up with this:
+
+![](http://mathurl.com/zkebu5r.png)
