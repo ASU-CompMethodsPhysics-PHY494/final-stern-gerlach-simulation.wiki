@@ -27,3 +27,7 @@ So here is where we are right now.
 The hamiltonian matrix is defined for the regions: 
 
 ![](http://mathurl.com/jovcach.png)
+
+from which the corresponding energy eigenstates are as follows:
+
+![](http://mathurl.com/jszoc4k.png)
