@@ -1,0 +1,3 @@
+Here is a great start for the introduction of the poster. Feel free to add or subtract. 
+
+The Stern-Gerlach experiment demonstrates that when a beam of atoms passes through an inhomogeneous (nonuniform) magnetic field the beam splits into two discrete states being spin up or spin down. This effect is purely quantum mechanical and is owing to an inherent property possessed by particles called Spin angular momentum. Spin is an intrinsic degree of freedom that is separate from moving particles’ spatial degrees of freedom. 
