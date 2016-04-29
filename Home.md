@@ -6,7 +6,7 @@ So I will push a chapter in a book that we will source in our report. It goes ov
 -Andrew Durkiewicz
 
 See this paper: http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0103-97332001000300023
-
+See this paper 2: http://www.physics.buffalo.edu/phy410-505-2010/topic3/app2/topic-3-2.pdf
 Quantum Hamiltonian:
 
 ![](http://mathurl.com/zwzt59e.png)
